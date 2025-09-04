@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Cadastro de Professores</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">
+      <img src="./Imagens/JK.jpg" alt="JK">
+      <span>EEJK</span>
+    </div>
+    <nav>
+
+      <ul>
+        <li><a href="Index.html" class="tab-link" data-tab="inicio">Início</a></li>
+        <li><a href="Cadastro_aluno.html" class="tab-link" data-tab="alunos">Alunos</a></li>
+        <li><a href="Cadastro_professor.html" class="tab-link" data-tab="professores">Professores</a></li>
+        <li><a href="Cadastro_matrícula.html" class="tab-link" data-tab="matrícula">Matrícula</a></li>
+      </ul>
+    </nav>
+  </header>
+
+
+    <div class="container">
+      <h1>Cadastro de Professores</h1>
+
+      <form id="formProfessor">
+        <div>
+          <label for="nome">Nome:</label>
+          <input type="text" id="nome" required>
+        </div>
+
+        <div>
+          <label for="cpf">CPF:</label>
+          <input type="text" id="cpf" required>
+        </div>
+
+        <div>
+          <label for="materia">Matéria:</label>
+          <input type="text" id="materia" required>
+        </div>
+
+        <div>
+          <label for="especializacao">Especialização:</label>
+          <input type="text" id="especializacao" required>
+        </div>
+
+        <div>
+          <label for="telefone">Telefone:</label>
+          <input type="tel" id="telefone" required>
+        </div>
+
+        <div>
+          <label for="nascimento">Data de Nascimento:</label>
+          <input type="date" id="nascimento" required>
+        </div>
+
+        <div class="full-width">
+          <label for="endereco">Endereço:</label>
+          <input type="text" id="endereco" required>
+        </div>
+
+        <div class="full-width">
+          <label for="email">Email:</label>
+          <input type="email" id="email" required>
+        </div>
+
+        <button type="submit">Cadastrar Professor</button>
+      </div>
+
+        </tbody>
+      </table>
+    </div>
+  </div>
